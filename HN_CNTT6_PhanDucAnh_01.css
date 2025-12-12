@@ -1,0 +1,120 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.header{
+height: 233px;
+}
+.logo{
+  width: 100%;
+  height: 100%;
+}
+.logo img{
+  width: 124px;
+  height: 123px;
+}
+.logo h1{
+  font-size: 40px;
+  color: #3A96D2;
+}
+.nav li{
+  font-size: 30px;
+  width: 171px;
+}
+.nav li a{
+  text-decoration: none;
+  color: black;
+}
+.nav li a:hover{
+  color: #013CFF;
+}
+.banner img{
+  width: 100vw;
+  height: 548px;
+}
+main{
+  background-color: #F3F3F3;
+  padding-bottom: 20px;
+}
+.content-top{
+  height: 648px;
+  margin: 37px 47px;
+}
+.top-right{
+  width: 100%;
+  height: 100%;
+}
+.top-left{
+  width: 100%;
+  height: 100%;
+  background-color: #DDF5FF;
+  flex-direction: column;
+}
+.top-left .title{
+  font-size: 68px;
+}
+.top-left button{
+  width: 282px;
+  height: 90px;
+  border-radius: 60px;
+  font-size: 38px;
+}
+.top-right img{
+  width: 100%;
+  height: 100%;
+}
+.content-bottom{
+  height: 790px;
+  margin: 37px 47px;
+}
+.bot-left{
+  width: 100%;
+  height: 100%;
+}
+.bot-left img{
+  width: 100%;
+  height: 100%;
+}
+.bot-right{
+  width: 100%;
+  height: 100%;
+  background-color: white;
+}
+.bot-right .title{
+  font-size: 68px;
+  text-align: center;
+}
+.bot-right ul{
+  font-size: 38px;
+  margin-left: 58px;
+  font-weight: 400;
+  margin-top: 82px;
+}
+.bot-right button{
+  width: 282px;
+  height: 90px;
+  border-radius: 60px;
+  font-size: 38px;
+  align-self: center;
+  margin-top: 119px;
+}
+.slogan{
+  font-size: 80px;
+  font-weight: bold;
+  color: #5288A2;
+}
+.in4{
+  margin-top: 60px;
+  font-size: 30px;
+  font-weight: 400;
+  gap: 78px;
+  margin-left: 194px;
+}
+.tag{
+  margin-top: 93px;
+  text-align: center;
+  font-size: 24px;
+  font-weight: 400;
+  font-family: Inknut Antiqua, serif;
+}
